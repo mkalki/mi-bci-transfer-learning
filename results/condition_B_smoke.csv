@@ -1,0 +1,2 @@
+subject,seed,k,condition,accuracy,kappa,best_epoch
+2,0,4147,B,0.3298611111111111,0.10648148148148151,14

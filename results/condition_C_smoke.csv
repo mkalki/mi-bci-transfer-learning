@@ -1,0 +1,5 @@
+subject,seed,k,condition,accuracy,kappa,norm
+3,0,32,C,0.7291666666666666,0.6388888888888888,source
+3,0,32,C_frozen,0.71875,0.625,source
+3,0,32,C,0.7326388888888888,0.6435185185185186,target
+3,0,32,C_frozen,0.71875,0.625,target

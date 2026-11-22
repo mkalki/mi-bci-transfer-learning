@@ -1,0 +1,2 @@
+row_type,subject,share_B,share_C,diff_C_minus_B,n_seeds_B,n_seeds_C,expected_share_if_uniform
+subject,3,0.5789976455271244,0.5826242063194513,0.003626560792326927,1,1,0.5
